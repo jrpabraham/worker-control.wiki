@@ -24,9 +24,15 @@ The major proponents of self-managed market socialism in the 20th century includ
 
 Branko Horvat notes that participation is not simply more desirable, but also more economically viable than traditional hierarchical and authoritarian management as demonstrated by econometric measurements which indicate an increase in efficiency with greater participation in decision-making. According to Horvat, these developments are moving the world toward a self-governing socialistic mode of organization.[6]
 
-## Firm Output
+## Firm Performance
+
+* Using US panel data of firms to show that participation improves productivity by instrumental variables (Conte and Svenjar 1987).
 
 * A meta-anlaysis of 43 studies finds that codetermination laws are negatively associated with productivity, but profit sharing, worker ownership, and worker participation in decisionmaking are all positively associated with productivity. All the observed correlations are stronger among labor-managed firms (firms owned andcontrolled by workers) than among participatory capitalist firms (firmsadopting one or more participation schemes involving employees, suchas ESOPs or quality circles) (Doucouliagos 1995).
+
+* Outside ownership of security exchanges becomes relatively more efficient than a members' cooperative as: (i) the variation across the membership becomes more skewed; and (ii) the exchange faces more competition. (Hart and Moore 1996).
+
+* Cooperatives do not achieve first best under perfect competition because rent is used to protect members from competition. When members have common preference orderings results in first best (Hart and Moore 1998).
 
 * Monopsonistic sugar mills in India when privately owned increase production and more likely to make loans to farmers compared to cooperative or state-run mills (Sukhtankar 2017).
 
@@ -41,6 +47,8 @@ Branko Horvat notes that participation is not simply more desirable, but also mo
 * Admin data from Uruguay social security panel can rank workers on ability by looking at intra-firm wage distributions. Worker-managed firms have a more compressed compensation structure than conventional firms, and high-ability members are more likely than other members to exit (Burdin 2016).
 
 * Study of sugar cooperatives in Maharashtra. When there is disproportionate control due to assets and lump-sum transfers are restricted elites will depress prices to extract rent from poorer members (Banerjee et al. 2001).
+
+* Under incomplete employment contracts and imperfect information about ability, workers will vote in a tax on wages distorting incentives.
 
 ## Moral Hazard and Adverse Selection
 
@@ -60,6 +68,8 @@ Branko Horvat notes that participation is not simply more desirable, but also mo
 * Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006).
 
 ## Handbooks and Reviews
+
+* Endogenous Preferences: The Cultural Consequences of Markets and Other Economic Institutions (Bowles 1998)
 
 * Survey of kibbutzim as a case study for equal-sharing arrangements (Abramitzky 2011). Views arrangements as risk-sharing communities subject to incentive constraints, participation constraints, and free riding constraints. Discussed studies show that highly educated individuals are more likely to exit so members must make create lock in devices upon entry. Kibbutzim rely on screening mehcanisms because entrants tend be to low ability. Self-reported work ethic is lower in more equal kibbutz but more hours worked. Enforcement by social means is prevalent. Financial stress could induce less equal sharing. 
 
