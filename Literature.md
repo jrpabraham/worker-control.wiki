@@ -16,13 +16,15 @@ Literature on worker self-management in the production of private goods.
 
 * P.J. Proudhon
 
-## Socialist Literature
+## Early Thought.
 
-The major proponents of self-managed market socialism in the 20th century include the economists Benjamin Ward, Jaroslav Vanek and Branko Horvat.[5] The Ward–Vanek model of self-management involves the diffusion of entrepreneurial roles amongst all the partners of the enterprise.
+* Study of labor supply in a cooperative association (Sen 1966). Allocations according to need results in undersupply of labor while according to work produces an oversupply? When every individual is utilitarian then every allocation is optimal. 
 
-(The general theory of labor-managed market economies)
+* Labor-managed firms maximizes income per worker which leads to perverse behavior like laying off workers, restricting entry, etc. (Vanek 1970).
 
-Branko Horvat notes that participation is not simply more desirable, but also more economically viable than traditional hierarchical and authoritarian management as demonstrated by econometric measurements which indicate an increase in efficiency with greater participation in decision-making. According to Horvat, these developments are moving the world toward a self-governing socialistic mode of organization.[6]
+* Branko Horvat notes that participation is not simply more desirable, but also more economically viable than traditional hierarchical and authoritarian management as demonstrated by econometric measurements which indicate an increase in efficiency with greater participation in decision-making. According to Horvat, these developments are moving the world toward a self-governing socialistic mode of organization.[6]
+
+* The Theory of Labour-Managed Firms and of Profit Sharing (Meade 1972).
 
 ## Firm Performance
 
@@ -44,11 +46,15 @@ Branko Horvat notes that participation is not simply more desirable, but also mo
 
 ## Wages and Compensation
 
+* Cooperative plywood companies are more inclined to adjust pay than employment and evidence that cooperative shares are underpriced (Craig and Pencavel 1992).
+
+* Structural estimates of cooperative objective function shows that they emphasize employment over earnings (Craig and Pencavel 1993)
+
+* Why are cooperatives so rare? Under incomplete employment contracts and imperfect information about ability, workers will vote in a tax on wages distorting incentives (Kremer 1997).
+
 * Admin data from Uruguay social security panel can rank workers on ability by looking at intra-firm wage distributions. Worker-managed firms have a more compressed compensation structure than conventional firms, and high-ability members are more likely than other members to exit (Burdin 2016).
 
 * Study of sugar cooperatives in Maharashtra. When there is disproportionate control due to assets and lump-sum transfers are restricted elites will depress prices to extract rent from poorer members (Banerjee et al. 2001).
-
-* Under incomplete employment contracts and imperfect information about ability, workers will vote in a tax on wages distorting incentives.
 
 ## Moral Hazard and Adverse Selection
 
@@ -68,6 +74,8 @@ Branko Horvat notes that participation is not simply more desirable, but also mo
 * Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006).
 
 ## Handbooks and Reviews
+
+*  (Bonin, Jones, and Putterman 1993).
 
 * Endogenous Preferences: The Cultural Consequences of Markets and Other Economic Institutions (Bowles 1998)
 
