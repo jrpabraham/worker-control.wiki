@@ -16,6 +16,25 @@
 
 * Kremer: Are there institutional innovations that reduce inefficient redistribution among cooperative members?
 
+* What is the interaction between cooperative firms (who might be egalitarian) and the intra-firm skill distribution of workers?
+
+* The theoretical effect of worker control on firm size is unclear. There is little/no empirical evidence.
+
+* Why wouldn't labor councils just collude against firm owners? How would they even overcome collective action problems?
+
 ## Opportunities
 
 * Individual panel level of data from population census of 1983 and 1995 including Israeli citizens who answered extensive questionnaire. There is data on kibbutzim students.
+
+## Intellectual History of Organizational Behavior
+
+1. Under complete contracting, property rights don't matter for efficiency. Non-contractabilities and moral hazard justifies some form of worker management.
+
+2. Management technology would affect productivity, firm size, etc. (Walker 1887, Leibenstein 1966, Lucas 1978).
+
+3. Why don't all firms adopt optimal management technologies? 
+
+	* They do and any differences stem from exogenous factors.
+	* Competition is not sufficient to select out poor-performing firms.
+	* Unaware of efficient technologies.
+	* It involves some fixed cost which is difficult to finance in incomplete markets. 

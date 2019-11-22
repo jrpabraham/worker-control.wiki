@@ -16,7 +16,7 @@ Literature on worker self-management in the production of private goods.
 
 * P.J. Proudhon
 
-## Early Thought.
+## Early Thought
 
 * Study of labor supply in a cooperative association (Sen 1966). Allocations according to need results in undersupply of labor while according to work produces an oversupply? When every individual is utilitarian then every allocation is optimal. 
 
@@ -50,6 +50,8 @@ Literature on worker self-management in the production of private goods.
 
 * Structural estimates of cooperative objective function shows that they emphasize employment over earnings (Craig and Pencavel 1993)
 
+* TFP is between 6-14% higher in worker-owned plywood companies (Craig and Pencavel 1995).
+
 * Why are cooperatives so rare? Under incomplete employment contracts and imperfect information about ability, workers will vote in a tax on wages distorting incentives (Kremer 1997).
 
 * Admin data from Uruguay social security panel can rank workers on ability by looking at intra-firm wage distributions. Worker-managed firms have a more compressed compensation structure than conventional firms, and high-ability members are more likely than other members to exit (Burdin 2016).
@@ -59,6 +61,8 @@ Literature on worker self-management in the production of private goods.
 ## Moral Hazard and Adverse Selection
 
 * Groups of workers that voted to determine their compensation scheme provided significantly more effort than groups that had no say in how they would be compensated. This effect is robust to controls for the compensation scheme implemented, worker characteristics such as ability and gender, and possible sorting. (Mellizo et al. 2014).
+
+* Physicians reduce foot-dragging when they mutually assign cases compared to supervisor assignment (Chan 2016). Physicians in the same location have better information about each other and that, in the self-managed system, they use this information to assign patients.
 
 ## Informal Worker Cooperation
 
@@ -73,7 +77,17 @@ Literature on worker self-management in the production of private goods.
 * Tests team production under no monitoring, central monitoring, and peer monitoring and workers prefer peer monitoring unless they cannot overcome the collective action problem (Grosse et al. 2011).
 * Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006).
 
+## Related Work on Firm Management
+
+* Trust improves decentralization of firm decision-making and increases CEO span-of-control (Bloom et al. 2012).
+
+* Field experiments with firms (Bandiera et al. 2011).
+
+* Why Organizations Fail: Models and Cases (Garicano and Rayo 2016).
+
 ## Handbooks and Reviews
+
+* Incomplete Contracts and the Internal Organization of Firms (Aghion, Bloom, and Van Reenen 2013).
 
 *  (Bonin, Jones, and Putterman 1993).
 
