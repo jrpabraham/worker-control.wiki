@@ -64,9 +64,14 @@ Literature on worker self-management in the production of private goods.
 
 * Physicians reduce foot-dragging when they mutually assign cases compared to supervisor assignment (Chan 2016). Physicians in the same location have better information about each other and that, in the self-managed system, they use this information to assign patients.
 
-## Informal Worker Cooperation
+## Social Organization
 
-* Workers are willing to accept wage cuts but not when it can be observed by other workers [(Breza et al. 2017)](https://events.berkeley.edu/documents/user_uploads/Scabs.pdf). Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
+* Social connections can drivebehavior in the workplace: workers and managers internalize connections can drive behavior in the workplace: workers and managers internalize the effect of their effort on colleagues with whom they are socially connected. Moreover, social connections and monetary incentives interact, and the extent to which agents internalize the externality depends on the strength of monetary incentives (Bandiera et al. 2009).
+
+* Workers are willing to accept wage cuts but not when it can be observed by other workers [(Breza et al. 2017)](https://events.berkeley.edu/documents/user_uploads/Scabs.pdf). 
+
+* Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
+
 
 ## Game Theoretical/Behavioral Facts
 
@@ -89,7 +94,7 @@ Literature on worker self-management in the production of private goods.
 
 * Incomplete Contracts and the Internal Organization of Firms (Aghion, Bloom, and Van Reenen 2013).
 
-*  (Bonin, Jones, and Putterman 1993).
+* Bonin, Jones, and Putterman (1993).
 
 * Endogenous Preferences: The Cultural Consequences of Markets and Other Economic Institutions (Bowles 1998)
 
