@@ -22,13 +22,17 @@
 
 * Why wouldn't labor councils just collude against firm owners? How would they even overcome collective action problems?
 
+* How much of this intrinsic value elicitation by Bartling et al. is due to errors?
+
+* Can do a Bartling type elicitation to measure valuation of democratic control. Even in a setting where technocratic delegation is profitable, citizens may instrinsically value participation rights (Skill vs. Voice, Casey). If it's a control premium, then instrinsic value of democratic decisionmaking should be weakly less than Bartling et al. estimate
+
 ## Opportunities
 
 * Individual panel level of data from population census of 1983 and 1995 including Israeli citizens who answered extensive questionnaire. There is data on kibbutzim students.
 
 ## Intellectual History of Organizational Behavior
 
-1. Under complete contracting, property rights don't matter for efficiency. Non-contractabilities and moral hazard justifies some form of worker management.
+1. Under complete contracting, control rights don't matter for efficiency (Coase). Non-contractabilities and consequently moral hazard justifies some form of worker management.
 
 2. Management technology would affect productivity, firm size, etc. (Walker 1887, Leibenstein 1966, Lucas 1978).
 

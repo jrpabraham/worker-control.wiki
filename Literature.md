@@ -72,15 +72,17 @@ Literature on worker self-management in the production of private goods.
 
 * Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
 
-
 ## Game Theoretical/Behavioral Facts
 
+* Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
 * People are more likely to conform to policies (cooperation) when policy is chosen collectively, endogenously [(Dal Bo et al. 2010)](https://doi.org/10.1257/aer.100.5.2205).
-* People like to be agents [(Bartling et al. 2014)](https://doi.org/10.3982/ECTA11573).
+* Responsibility attribution can be effectively shifted and, second, this can constitute a strong motive for the delegation of a decision right. (Bartling and Fischbacher 2012).
+* Principals retain control rights even when it is profitable to delegate (Fehr, Herz, and Wilkening 2013). Principals exhibit a disutility from being overruled by agents. Controlling parties overprovide effort without convergence to the equilibrium prediction. Cannot rule out ex post regret aversion.
+* People like to be agents. There is an intrinsic value to control rights [(Bartling et al. 2014)](https://doi.org/10.3982/ECTA11573). Takes the difference between an elicited value of delegation and elicited value of an investment as an incentive compatible measures of intrinsic value.
 * Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
 * Individuals are neither patientnor consistent, group choices are both patient and highly consistent, and information exchange between participants helps groups converge to stable decisions (Denant-Boemont et al. 2017).
 * Tests team production under no monitoring, central monitoring, and peer monitoring and workers prefer peer monitoring unless they cannot overcome the collective action problem (Grosse et al. 2011).
-* Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006).
+* Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006). When control is exogenously imposed there is no control aversion. With control, the agents' reciprocal inclination is lower in a gift-exchange game.
 
 ## Related Work on Firm Management
 
@@ -91,6 +93,8 @@ Literature on worker self-management in the production of private goods.
 * Why Organizations Fail: Models and Cases (Garicano and Rayo 2016).
 
 ## Handbooks and Reviews
+
+* Non-financial motivations to work (Ellingsen and Johanneson 2007).
 
 * Incomplete Contracts and the Internal Organization of Firms (Aghion, Bloom, and Van Reenen 2013).
 
