@@ -62,6 +62,8 @@ Literature on worker self-management in the production of private goods.
 
 * Groups of workers that voted to determine their compensation scheme provided significantly more effort than groups that had no say in how they would be compensated. This effect is robust to controls for the compensation scheme implemented, worker characteristics such as ability and gender, and possible sorting. (Mellizo et al. 2014).
 
+* When workers can vote on compensation schemes (piece rates vs. rank-ordering) output is seven to twelve percentage points higher (Mellizo et al. 2017).
+
 * Physicians reduce foot-dragging when they mutually assign cases compared to supervisor assignment (Chan 2016). Physicians in the same location have better information about each other and that, in the self-managed system, they use this information to assign patients.
 
 ## Social Organization
@@ -77,8 +79,10 @@ Literature on worker self-management in the production of private goods.
 * Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
 * People are more likely to conform to policies (cooperation) when policy is chosen collectively, endogenously [(Dal Bo et al. 2010)](https://doi.org/10.1257/aer.100.5.2205).
 * Responsibility attribution can be effectively shifted and, second, this can constitute a strong motive for the delegation of a decision right. (Bartling and Fischbacher 2012).
-* Principals retain control rights even when it is profitable to delegate (Fehr, Herz, and Wilkening 2013). Principals exhibit a disutility from being overruled by agents. Controlling parties overprovide effort without convergence to the equilibrium prediction. Cannot rule out ex post regret aversion.
+* Principals retain control rights even when it is profitable to delegate (Fehr, Herz, and Wilkening 2013). Principals exhibit a disutility from being overruled by agents. Controlling parties overprovide effort without convergence to the equilibrium prediction. Cannot rule out ex post regret or ambiguity aversion.
 * People like to be agents. There is an intrinsic value to control rights [(Bartling et al. 2014)](https://doi.org/10.3982/ECTA11573). Takes the difference between an elicited value of delegation and elicited value of an investment as an incentive compatible measures of intrinsic value.
+* Our data confirm the prediction that optimal monitoring depends non-monotonically on the interest alignment between managers and workers. Managers also show some preferences for control that seem to be driven by loss aversion. We also find mild evidence for hidden benefits and costs of control. However, behavioral biases have only limited effects on organizational outcomes (Domingues-Martinez et al. 2014).
+* Agents overvalue the instrumental utility of their decision rights (Sloof and von Siemens 2016). Subjects pay to make an uninformed decision and they pay more if the illusion of control is stronger.
 * Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
 * Individuals are neither patientnor consistent, group choices are both patient and highly consistent, and information exchange between participants helps groups converge to stable decisions (Denant-Boemont et al. 2017).
 * Tests team production under no monitoring, central monitoring, and peer monitoring and workers prefer peer monitoring unless they cannot overcome the collective action problem (Grosse et al. 2011).
