@@ -40,6 +40,8 @@ Literature on worker self-management in the production of private goods.
 
 * A comparison of firms under German codetermination laws. Greater worker representation makes firms sell at 31% stock market discount, have longer payrolls, and leveraging up firm. (Gorton and Schmid 2004).
 
+* German companies mandated under codetermination law saw increased capital investment, increases labor productivity, increases the share of women on the board with little to no wage effects (Jager et al. 2019).
+
 ## Investment
 
 * Proposes OLG model to describe interaction of incumbents and entrant in cooperatives.  (Rey and Tirole 2007).
