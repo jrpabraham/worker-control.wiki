@@ -102,6 +102,8 @@ Literature on worker self-management in the production of private goods.
 
 * Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
 
+* Handbook chapter on social norms in the labor market (Zimmerman and Gorges 2020).
+
 ### Self-Control
 
 * Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
