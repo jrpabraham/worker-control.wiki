@@ -104,6 +104,8 @@ Literature on worker self-management in the production of private goods.
 
 * Handbook chapter on social norms in the labor market (Zimmerman and Gorges 2020).
 
+* People find meaning in work (Cassar and Meier 2018)
+
 ### Self-Control
 
 * Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
