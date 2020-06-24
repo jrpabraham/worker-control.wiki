@@ -40,6 +40,8 @@ Literature on worker self-management in the production of private goods.
 
 * A comparison of firms under German codetermination laws. Greater worker representation makes firms sell at 31% stock market discount, have longer payrolls, and leveraging up firm. (Gorton and Schmid 2004).
 
+* German companies mandated under codetermination law saw increased capital investment, increases labor productivity, increases the share of women on the board with little to no wage effects (Jager et al. 2019).
+
 ## Investment
 
 * Proposes OLG model to describe interaction of incumbents and entrant in cooperatives.  (Rey and Tirole 2007).
@@ -74,6 +76,14 @@ Literature on worker self-management in the production of private goods.
 
 * Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
 
+## Work Conditions
+
+* Anti-sweatshop campaigns on Indonesian firms led to larger wage increases and reduced investment, profits, and probability of closure for small firms. No effect on employment [(Harrison and Scorse, 2010)](http://www.aeaweb.org/articles.php?doi=10.1257/aer.100.1.247).
+
+* Intervention on Bangladeshi garment factories to privately enforce labor laws led to better physical safety and awareness with little cost in terms of efficiency. Largely driven by well-managed firms (Boudreau, 2020).
+
+* We document that migrants are in firms with higher wages but worse working conditions, but as their careers progress, they have higher mobility than locals as they move toward firms with better conditions. These facts are consistent with a model in which migrants are poorly informed about working conditions upon beginning work but learn more as they gain experience in the industry (Boudreau et al., 2020).
+
 ## Game Theoretical/Behavioral Facts
 
 ### Control Aversion
@@ -91,6 +101,10 @@ Literature on worker self-management in the production of private goods.
 ### Social Norms
 
 * Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
+
+* Handbook chapter on social norms in the labor market (Zimmerman and Gorges 2020).
+
+* People find meaning in work (Cassar and Meier 2018)
 
 ### Self-Control
 
