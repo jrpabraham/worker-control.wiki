@@ -1,6 +1,6 @@
 Literature on worker self-management in the production of private goods.
 
-## Motivation
+### Motivation
 
 * Due to the 2010s economic crisis in Greece, a number of factories have been occupied and have become self-managed along the lines of autogestión.
 * During the Great Depression, worker and utility cooperatives flourished to the point that more than half of American farmers belonged to a cooperative.
@@ -10,13 +10,13 @@ Literature on worker self-management in the production of private goods.
 * In Israel, worker cooperatives emerged in the early 20th century alongside the Kibbutz, the collective farming movement. The Kibbutz is a cooperative movement which was founded on Zionist ideas, with the intention to cultivate land and increase the number of Jewish settlements.
 * Kenya has the highest proportion, in percentage points, of GDP attributable to cooperatives globally, standing at 45 per cent, followed by New Zealand with 22 per cent. The total number of societies and unions rose by 7.3 per cent from 13,256 in 2010 to 14,228 in 201* 
 
-## Classical Literature
+### Classical Literature
 
 * Worker managed firms are more efficient and will replace capitalist firms. This didn't happen because of collective action probems (Schwartz; Mill).
 
 * P.J. Proudhon
 
-## Early Thought
+### Early Thought
 
 * Study of labor supply in a cooperative association (Sen 1966). Allocations according to need results in undersupply of labor while according to work produces an oversupply? When every individual is utilitarian then every allocation is optimal. 
 
@@ -26,7 +26,7 @@ Literature on worker self-management in the production of private goods.
 
 * The Theory of Labour-Managed Firms and of Profit Sharing (Meade 1972).
 
-## Firm Performance
+### Firm Performance and Productivity
 
 * Using US panel data of firms to show that participation improves productivity by instrumental variables (Conte and Svenjar 1987).
 
@@ -42,11 +42,12 @@ Literature on worker self-management in the production of private goods.
 
 * German companies mandated under codetermination law saw increased capital investment, increases labor productivity, increases the share of women on the board with little to no wage effects (Jager et al. 2019).
 
-## Investment
+
+### Investment
 
 * Proposes OLG model to describe interaction of incumbents and entrant in cooperatives.  (Rey and Tirole 2007).
 
-## Wages and Compensation
+### Wages and Compensation
 
 * Cooperative plywood companies are more inclined to adjust pay than employment and evidence that cooperative shares are underpriced (Craig and Pencavel 1992).
 
@@ -60,7 +61,7 @@ Literature on worker self-management in the production of private goods.
 
 * Study of sugar cooperatives in Maharashtra. When there is disproportionate control due to assets and lump-sum transfers are restricted elites will depress prices to extract rent from poorer members (Banerjee et al. 2001).
 
-## Moral Hazard and Adverse Selection
+### Moral Hazard and Adverse Selection
 
 * Groups of workers that voted to determine their compensation scheme provided significantly more effort than groups that had no say in how they would be compensated. This effect is robust to controls for the compensation scheme implemented, worker characteristics such as ability and gender, and possible sorting. (Mellizo et al. 2014).
 
@@ -68,7 +69,11 @@ Literature on worker self-management in the production of private goods.
 
 * Physicians reduce foot-dragging when they mutually assign cases compared to supervisor assignment (Chan 2016). Physicians in the same location have better information about each other and that, in the self-managed system, they use this information to assign patients.
 
-## Social Organization
+### Discrimination
+
+* Using Germand matched employee-employer data finds intra-firm gender wage gap is smaller for firms with works council and those covered by collective wage agreements. [(Heinze and Wolf, 2010)](https://doi.org/10.1007/s00148-008-0229-0).
+
+### Social Organization
 
 * Social connections can drivebehavior in the workplace: workers and managers internalize connections can drive behavior in the workplace: workers and managers internalize the effect of their effort on colleagues with whom they are socially connected. Moreover, social connections and monetary incentives interact, and the extent to which agents internalize the externality depends on the strength of monetary incentives (Bandiera et al. 2009).
 
@@ -76,7 +81,7 @@ Literature on worker self-management in the production of private goods.
 
 * Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
 
-## Work Conditions
+### Work Conditions
 
 * Anti-sweatshop campaigns on Indonesian firms led to larger wage increases and reduced investment, profits, and probability of closure for small firms. No effect on employment [(Harrison and Scorse, 2010)](http://www.aeaweb.org/articles.php?doi=10.1257/aer.100.1.247).
 
@@ -84,9 +89,31 @@ Literature on worker self-management in the production of private goods.
 
 * We document that migrants are in firms with higher wages but worse working conditions, but as their careers progress, they have higher mobility than locals as they move toward firms with better conditions. These facts are consistent with a model in which migrants are poorly informed about working conditions upon beginning work but learn more as they gain experience in the industry (Boudreau et al., 2020).
 
-## Game Theoretical/Behavioral Facts
+### Unions
 
-### Control Aversion
+* Recent empirical studies have mostly focused on estimating the union wage premium. Lots of early work by Hank Farber. Related question on what determines union objectives.
+
+* Mixed results on the threat of unionization on non-union wages [(Farber, 2005)](https://doi.org/10.1177/001979390505800302).
+
+* A handbook on the economics of unionization [(Barrows, 2017)](https://doi.org/10.4324/9781351299480). ARE article on unionization and inequality. [(Ahlquist, 2017)](https://doi.org/10.1146/annurev-polisci-051215-023225).
+
+* RD on close union elections with matched employee-employer data show unionization leads to exit of experienced, older workers and entry of new workers, reducing payroll and observed wages. [(Frandsen, 2014)](https://pdfs.semanticscholar.org/9b92/f326f4574c41a273dccfedbbb8ca13eb6e29.pdf?_ga=2.67894097.1515819699.1566227142-1389228601.1566227142).
+
+* New dataset on pre-1973 unionization estimates a significant union premium, negative selection into unions follows a u-curve, non-white workers are more likely to unionize, and unionization reduces inequality [(Farber et al., 2018)](https://www.nber.org/papers/w24587).
+
+* Structural analysis shows that labor market conflict led to the decline of the Rust Belt due to hold up [(Alder, Lagakos, and Ohanian, 2019)](https://www.dropbox.com/s/l6u35eopv57is7g/rust_belt_ALO.pdf?dl=0).
+
+* RD of right-to-work laws in the US shows that it reduces vote share of Democrats, voter turnout, and lower representation of working class in office [(Feigenbaum et al., 2019)](https://doi.org/10.3386/w24259).
+
+* A nationally representative US survey of employees show workers have a preference for union membership that entails collective bargaining, provision of social welfare, and board representation. There is only a weak relationship between party preference and union preference. [(Hertel-Fernandex)](https://gcgj.mit.edu/sites/default/files/imce/resource-uploads/Hertel-Fernandez%20et%20al%20Working%20Paper%20on%20US%20Worker%20Preferences%20for%20Labor%20Representation.pdf).
+
+* Political competition between union representatives in France increased union membership by around 8 percentage points and employers' trust in unions by 45 percent of a standard deviation. The reform also increased workers' trust in unions and the frequency of labor conflicts in manufacturing [(Askenazy and Breda, 2020)](https://ssrn.com/abstract=3596693).
+
+* Unions helped institutionalize norms of equity, reducing the dispersion of nonunion wages in highly unionized regions and industries [(Western and Rosenfeld, 2011)](https://doi.org/10.1177/0003122411414817).
+
+### Game Theoretical/Behavioral Facts
+
+#### Control Aversion
 
 * Agents reduce performance in a principal-agent game when given a minimum performance rule and is perceived as a signal of distrust (Falk and Kosfeld 2006). When control is exogenously imposed there is no control aversion. With control, the agents' reciprocal inclination is lower in a gift-exchange game.
 * People are more likely to conform to policies (cooperation) when policy is chosen collectively, endogenously [(Dal Bo et al. 2010)](https://doi.org/10.1257/aer.100.5.2205).
@@ -98,7 +125,7 @@ Literature on worker self-management in the production of private goods.
 * Agents overvalue the instrumental utility of their decision rights (Sloof and von Siemens 2016). Subjects pay to make an uninformed decision and they pay more if the illusion of control is stronger.
 * Individuals are willing to forego pay to be able to decide another's payoff (Pikulina and Tergiman 2017). Separately identify social preferences and procedural utility.
 
-### Social Norms
+#### Social Norms
 
 * Introduces a conformist agent who behaves fairly if they perceive a corresponding social norm (Sliwka 2007). Principals possess superior information about type distribution and those who choose to trust agents send a signal to conformists that most agents are moral.
 
@@ -106,12 +133,12 @@ Literature on worker self-management in the production of private goods.
 
 * People find meaning in work (Cassar and Meier 2018)
 
-### Self-Control
+#### Self-Control
 
 * Comparison of collective and individual commitment technologies for dynamically inconsistent agents. First, welfare is highest under either full centralization or laissez-faire. Second, introducing collective action only on consumption decisions yields no commitment. Last, individuals’ relative preferences for commitment may reverse depending on whether future consumption decisions are centralized or not (Lizzeri and Yariv 2017).
 * Individuals are neither patientnor consistent, group choices are both patient and highly consistent, and information exchange between participants helps groups converge to stable decisions (Denant-Boemont et al. 2017).
 
-## Related Work on Firm Management
+### Related Work on Firm Management
 
 * Trust improves decentralization of firm decision-making and increases CEO span-of-control (Bloom et al. 2012).
 
@@ -119,7 +146,7 @@ Literature on worker self-management in the production of private goods.
 
 * Why Organizations Fail: Models and Cases (Garicano and Rayo 2016).
 
-## Handbooks and Reviews
+### Handbooks and Reviews
 
 * Non-financial motivations to work (Ellingsen and Johanneson 2007).
 

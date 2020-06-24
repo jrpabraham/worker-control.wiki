@@ -1,8 +1,12 @@
 ## Questions
 
+* How does collective bargaining affect the size of the informal sector? A study of labor market segmentation.
+
+* What explains the decline of unionization in the US? Since there remains a strong preference among workers for CB, these may be due to exogenous factors.
+
 * Using data on kibbutzim to investigate collective commitment devices for brain drain. 
 
-* Investigaiton of workplaces are important sources of risk sharing. 
+* Investigation of workplaces are important sources of risk sharing. 
 
 * When lock down mechanisms are present, human capital createsmore enticing outside options for high-skilled members. There could be distorted incentives to produce human capital since this cannot be collectivized.
 
