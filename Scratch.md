@@ -30,6 +30,8 @@
 
 * Can do a Bartling type elicitation to measure valuation of democratic control. Even in a setting where technocratic delegation is profitable, citizens may instrinsically value participation rights (Skill vs. Voice, Casey). If it's a control premium, then instrinsic value of democratic decisionmaking should be weakly less than Bartling et al. estimate
 
+* The dynamics of labor conflict: maybe unions don't just try to take more of the fixed surplus but that they also have different time preferences than firm owners.
+
 ## Opportunities
 
 * Individual panel level of data from population census of 1983 and 1995 including Israeli citizens who answered extensive questionnaire. There is data on kibbutzim students.

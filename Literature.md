@@ -8,7 +8,9 @@ Literature on worker self-management in the production of private goods.
 * Known as Mitbestimmung, the modern law on codetermination is found principally in the Mitbestimmungsgesetz of 1976. The law allows workers to elect representatives (usually trade union representatives) for almost half of the supervisory board of directors. The legislation is separate from the main German company law Act for public companies, the Aktiengesetz. It applies to public and private companies, so long as there are over 2,000 employees. For companies with 500–2,000 employees, one third of the supervisory board must be elected. There is also legislation in Germany, known as the Betriebsverfassungsgesetz,[2] whereby workers are entitled to form Works Councils at local shop floor level.
 * 2012 was designated as the International Year of Cooperatives by the United Nations General Assembly on 18 December 2009.
 * In Israel, worker cooperatives emerged in the early 20th century alongside the Kibbutz, the collective farming movement. The Kibbutz is a cooperative movement which was founded on Zionist ideas, with the intention to cultivate land and increase the number of Jewish settlements.
-* Kenya has the highest proportion, in percentage points, of GDP attributable to cooperatives globally, standing at 45 per cent, followed by New Zealand with 22 per cent. The total number of societies and unions rose by 7.3 per cent from 13,256 in 2010 to 14,228 in 201* 
+* Kenya has the highest proportion, in percentage points, of GDP attributable to cooperatives globally, standing at 45 per cent, followed by New Zealand with 22 per cent. The total number of societies and unions rose by 7.3 per cent from 13,256 in 2010 to 14,228 in 201*
+* The number of worker-owned companies has more than [doubled](https://www.bloomberg.com/news/articles/2020-02-05/retiring-boomers-turn-to-co-ops-to-keep-their-businesses-running) in the past decade in the U.S.
+* [Policy discussion](https://tcf.org/content/report/reducing-economic-inequality-democratic-worker-ownership/?session=1)
 
 ### Classical Literature
 
@@ -79,7 +81,9 @@ Literature on worker self-management in the production of private goods.
 
 * Workers are willing to accept wage cuts but not when it can be observed by other workers [(Breza et al. 2017)](https://events.berkeley.edu/documents/user_uploads/Scabs.pdf). 
 
-* Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0).
+* Rural wages are rigid because workers perceive pay cuts to be unfair [(Breza et al. 2018)](https://6eafd482-a-574b6534-s-sites.googlegroups.com/a/supreetkaur.com/supreet-kaur/files/Kaur_WageRigidity.pdf?attachauth=ANoY7crQGrX4rTqonZEyoLOdIFk8w9Fz0KJvNgpzpHBsqxGNKQZAk8vbYsiMlijgs1Z3jCZSoNA56Mxk4S85q_84elfe9Ep4LV9SzQRPliRJRVA3g8ExRzowUg-ahbtfG_vUG_aP4cD3Keg_ZOigA6cTK3u0G7JrwjQxNPhAj99jwPYWOx5aGrN_jg1v_pSO9xvViGrNx90E0d8CY4TjfihidQRPz38_Zf1SvIdXMxOXGMh74ojbAnA%3D&attredirects=0)
+
+* Labor conflicts can have positive efficiency effects if there is an epxlicit code of conduct and conflicts are institutionalized [(MacLeod et al. 2020)](https://www.nber.org/papers/w27857).
 
 ### Work Conditions
 
@@ -93,7 +97,14 @@ Literature on worker self-management in the production of private goods.
 
 * Recent empirical studies have mostly focused on estimating the union wage premium. Lots of early work by Hank Farber. Related question on what determines union objectives.
 
+* Case study of Bridgestone plant shows that labor conflict coincides with lower product quality [(Krueger and Mas 2004)](https://www.jstor.org/stable/10.1086/381479)..
+
 * Mixed results on the threat of unionization on non-union wages [(Farber, 2005)](https://doi.org/10.1177/001979390505800302).
+
+* Analysis of auction data shows that firms discounted machines in the 
+resale market produced by dispute-affected facilities (Mas 2008).
+
+* Matched data on equity and NLRB representation elections uses event study design to estimate a long run effect of unionization on firm valuation of a taking 15-18 months to materialize. RD strategy shows near zero effects. [(Lee and Mas 2012)](https://doi.org/10.1093/qje/qjr058).
 
 * A handbook on the economics of unionization [(Barrows, 2017)](https://doi.org/10.4324/9781351299480). ARE article on unionization and inequality. [(Ahlquist, 2017)](https://doi.org/10.1146/annurev-polisci-051215-023225).
 
@@ -147,6 +158,8 @@ Literature on worker self-management in the production of private goods.
 * Why Organizations Fail: Models and Cases (Garicano and Rayo 2016).
 
 ### Handbooks and Reviews
+
+* Alternative Work Arrangements (Mas and Pallais 2020)
 
 * Non-financial motivations to work (Ellingsen and Johanneson 2007).
 
