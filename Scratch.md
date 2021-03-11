@@ -1,5 +1,11 @@
 ## Questions
 
+* Hirschman: does voice matter more when threat of exit is limited (as in recessions)? 
+
+* Do the effects of worker representation arise from information or preference asymmetries?
+
+* How does worker management affect hiring/wage discrimination?
+
 * How does collective bargaining affect the size of the informal sector? A study of labor market segmentation.
 
 * What explains the decline of unionization in the US? Since there remains a strong preference among workers for CB, these may be due to exogenous factors.
@@ -36,9 +42,13 @@
 
 * Individual panel level of data from population census of 1983 and 1995 including Israeli citizens who answered extensive questionnaire. There is data on kibbutzim students.
 
+* LDIC with works councils: Brazil, China, Mozambique, South Africa, (S. Korea), Venezuela.
+
 ## Intellectual History of Organizational Behavior
 
-1. Under complete contracting, control rights don't matter for efficiency (Coase). Non-contractabilities and consequently moral hazard justifies some form of worker management.
+What is ownership? Residual control rights over the means of production (GHM).
+
+1. Under complete contracting, control rights don't matter for efficiency (Coase). Transaction costs (Coase), asset specificity (Williamson, hold-up problem) gives reason for firm integration. Non-contractabilities (GHM) and consequently moral hazard justifies some form of worker management.
 
 2. Management technology would affect productivity, firm size, etc. (Walker 1887, Leibenstein 1966, Lucas 1978).
 
@@ -46,5 +56,5 @@
 
 	* They do and any differences stem from exogenous factors.
 	* Competition is not sufficient to select out poor-performing firms.
-	* Unaware of efficient technologies.
-	* It involves some fixed cost which is difficult to finance in incomplete markets. 
+	* Misinformatio of efficient technologies.
+	* It involves some fixed cost which is difficult to finance in incomplete markets.

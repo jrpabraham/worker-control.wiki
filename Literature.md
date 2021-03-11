@@ -44,10 +44,11 @@ Literature on worker self-management in the production of private goods.
 
 * German companies mandated under codetermination law saw increased capital investment, increases labor productivity, increases the share of women on the board with little to no wage effects (Jager et al. 2019).
 
+### Capital Formation
 
-### Investment
+* Proposes OLG model to describe interaction of incumbents and entrant in cooperatives (Rey and Tirole 2007).
 
-* Proposes OLG model to describe interaction of incumbents and entrant in cooperatives.  (Rey and Tirole 2007).
+* On firm entry, a logit model shows that worker heterogeneity and human capital specificity are associated with entry of labor-managed firms [(Belloc, 2017)](https://doi.org/10.1016/j.jce.2016.12.001).
 
 ### Wages and Compensation
 
@@ -89,9 +90,11 @@ Literature on worker self-management in the production of private goods.
 
 * Anti-sweatshop campaigns on Indonesian firms led to larger wage increases and reduced investment, profits, and probability of closure for small firms. No effect on employment [(Harrison and Scorse, 2010)](http://www.aeaweb.org/articles.php?doi=10.1257/aer.100.1.247).
 
-* Intervention on Bangladeshi garment factories to privately enforce labor laws led to better physical safety and awareness with little cost in terms of efficiency. Largely driven by well-managed firms (Boudreau, 2020).
+* Intervention on Bangladeshi garment factories to privately enforce labor laws (worker safety committees) led to better physical safety and awareness with little cost in terms of efficiency. Largely driven by well-managed firms [(Boudreau, 2020)](https://www.povertyactionlab.org/sites/default/files/research-paper/Multinational_Enforcement-of-Labor_Law_Boudreau_May2020_0.pdf).
 
 * We document that migrants are in firms with higher wages but worse working conditions, but as their careers progress, they have higher mobility than locals as they move toward firms with better conditions. These facts are consistent with a model in which migrants are poorly informed about working conditions upon beginning work but learn more as they gain experience in the industry (Boudreau et al., 2020).
+
+* A study of co-determination laws on a panel of Finnish firms reveals no effects on voluntary job separations, and at most small positive effects on other measures of job quality (job security, health, subjective job quality, and wages). Worker voice slightly raised firm survival, productivity, and capital intensity. A 2008 introduction of shop-floor representation had similarly limited effects. Interviews and surveys indicate that worker representation facilitates information sharing rather than boosting labor’s power. [(Harju et al. 2021)](https://doi.org/10.3386/w28522).
 
 ### Unions
 
@@ -158,6 +161,8 @@ resale market produced by dispute-affected facilities (Mas 2008).
 * Why Organizations Fail: Models and Cases (Garicano and Rayo 2016).
 
 ### Handbooks and Reviews
+
+* [Legal review](https://doi.org/10.2307/796676).
 
 * Alternative Work Arrangements (Mas and Pallais 2020)
 
