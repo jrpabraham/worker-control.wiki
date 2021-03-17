@@ -46,7 +46,14 @@
 
 ## Intellectual History of Organizational Behavior
 
-What is ownership? Residual control rights over the means of production (GHM).
+What is ownership? Residual control rights over the means of production (GHM). Distinction between management rights and residual claimaints. Further distinction between governance (democratic vs. shareholder). Which am I talking about here?
+
+
+							Worker claimants 	Capitalist claimants
+						|	
+Self-management 		|	Worker cooperatives Work councils, co-determination
+						|
+Centralized management 	|						Stock corporations
 
 1. Under complete contracting, control rights don't matter for efficiency (Coase). Transaction costs (Coase), asset specificity (Williamson, hold-up problem) gives reason for firm integration. Non-contractabilities (GHM) and consequently moral hazard justifies some form of worker management.
 

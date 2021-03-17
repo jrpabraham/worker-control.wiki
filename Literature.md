@@ -44,7 +44,11 @@ Literature on worker self-management in the production of private goods.
 
 * German companies mandated under codetermination law saw increased capital investment, increases labor productivity, increases the share of women on the board with little to no wage effects (Jager et al. 2019).
 
+* In Indian dairy cooperatives, team incentives may be limited by managers who oppose welfare-improving information sharing in order to maximize rents [(Rao and Shenoy, 2020)](http://manaswinirao.com/files/dairy_cooperatives.pdf).
+
 ### Capital Formation
+
+* Theoretical analysis of cooperative formation in a dynamic framework. The population of worker-owned firms is likely to grow countercyclically: in contrast with capitalist firms, many worker-owned firms are born during recessions, frequently out of capitalist firms, and are transformed into capitalist firms during economic booms [(Ben-Ner, 1988)](https://doi.org/10.1016/0167-2681(88)90052-2).
 
 * Proposes OLG model to describe interaction of incumbents and entrant in cooperatives (Rey and Tirole 2007).
 
@@ -162,7 +166,7 @@ resale market produced by dispute-affected facilities (Mas 2008).
 
 ### Handbooks and Reviews
 
-* [Legal review](https://doi.org/10.2307/796676).
+* When does worker ownership work? [(Hansmann, 1990)](https://doi.org/10.2307/796676).
 
 * Alternative Work Arrangements (Mas and Pallais 2020)
 
