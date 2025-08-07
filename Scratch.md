@@ -1,5 +1,7 @@
 ## Questions
 
+* What explains the preponderance of capitalist firms over worker cooperatives? Capital formation, challenges to organizing, survival, policy bias, etc.
+
 * Hirschman: does voice matter more when threat of exit is limited (as in recessions)? 
 
 * Do the effects of worker representation arise from information or preference asymmetries?
